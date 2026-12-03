@@ -30,7 +30,18 @@ const SITE = {
       // link: "profile" にすると、このサイトのプロフィールページに進みます
       //       ほかのサイトに飛ばしたいときは "https://..." を書きます（空ならタップしても何もしません）
       // image: 制作物のスクリーンショット 例: "images/work-timetable.png"
-      { title: "早稲田祭2026公式サイトー〇〇", image: "", link: "" },
+      { title: "新歓サイトーホームページ", image: "images/work-shinkan-home.webp", link: "https://wasedasai.github.io/26-Shinkan/" },
+      { title: "新歓サイトー新歓イベント", image: "images/work-shinkan-event.webp", link: "https://wasedasai.github.io/26-Shinkan/pages/event.html" },
+      { title: "新歓サイトーよくある質問・お問い合わせ", image: "images/work-shinkan-question.webp", link: "https://wasedasai.github.io/26-Shinkan/pages/question.html" },
+      { title: "新歓サイトー局紹介", image: "images/work-shinkan-division.webp", link: "https://wasedasai.github.io/26-Shinkan/pages/division.html" },
+      { title: "参加団体・参加者募集サイトーホームページ", image: "images/work-sansan-home.webp", link: "https://wasedasai.github.io/2026-sansan/index.html" },
+      { title: "参加団体・参加者募集サイトー募集の流れ", image: "images/work-sansan-flow.png", link: "https://wasedasai.github.io/2026-sansan/pages/flow.html" },
+      { title: "参加団体・参加者募集サイトー企画紹介ページ", image: "images/work-sansan-kikaku.webp", link: "https://wasedasai.github.io/2026-sansan/pages/okumastage.html" },
+      { title: "仮サイトーホームページ", image: "images/work-kari-home.png", link: "" },
+      { title: "早稲田祭2026公式サイトーアクセスマップ", image: "images/work-official-welcome.webp", link: "https://wasedasai.net/welcome" },
+      { title: "早稲田祭2026公式サイトーアーティストライブ", image: "images/work-official-artist.png", link: "https://wasedasai.net/artist" },
+      { title: "早稲田祭2026公式サイトーメッセージ企画", image: "images/work-official-message.png", link: "https://wasedasai.net/message" },
+      { title: "早稲田祭2026公式サイトーお問い合わせ", image: "images/work-official-contact.png", link: "https://wasedasai.net/contact" },
     ],
   },
 
