@@ -41,6 +41,7 @@ const SITE = {
       { title: "参加団体・参加者募集サイトー募集の流れ", image: "images/work-sansan-flow.png", link: "https://wasedasai.github.io/2026-sansan/pages/flow.html" },
       { title: "参加団体・参加者募集サイトー企画紹介ページ", image: "images/work-sansan-kikaku.webp", link: "https://wasedasai.github.io/2026-sansan/pages/okumastage.html" },
       { title: "仮サイトーホームページ", image: "images/work-kari-home.png", link: "" },
+      { title: "早稲田祭2026公式サイトーホームページ", image: "images/work-official-home.webp", link: "https://wasedasai.net/" },
       { title: "早稲田祭2026公式サイトーアクセスマップ", image: "images/work-official-welcome.webp", link: "https://wasedasai.net/welcome" },
       { title: "早稲田祭2026公式サイトーアーティストライブ", image: "images/work-official-artist.png", link: "https://wasedasai.net/artist" },
       { title: "早稲田祭2026公式サイトーメッセージ企画", image: "images/work-official-message.png", link: "https://wasedasai.net/message" },
