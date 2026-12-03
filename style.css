@@ -338,7 +338,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font-weight: 700;
 }
 .works-label::after { content: ""; flex: 1; border-bottom: 1px solid var(--ink); }
-.works-role { margin: 0 0 32px; font-size: 0.95rem; }
+.works-role { margin: 0 0 32px; font-size: 0.95rem; white-space: pre-line; line-height: 1.8; }
 .work-list { display: flex; flex-direction: column; gap: 22px; }
 .work {
   display: block;
